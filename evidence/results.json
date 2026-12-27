@@ -1,0 +1,313 @@
+{
+  "window": {
+    "outputs": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_fb67c5e4ecbd4b89bf3fb74e",
+        "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+        "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-d2927b6555d556f1f9fc61b672745f2e7b2873b1e35259e12e5838c7565a4894",
+        "pack": {
+          "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+          "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2"
+        }
+      }
+    },
+    "ranges": [
+      [
+        0,
+        1600
+      ],
+      [
+        1600,
+        1663
+      ]
+    ],
+    "answer": {
+      "status": "UNRESOLVED",
+      "minimum": {
+        "count": 20,
+        "proof": [
+          "ROLL2:min",
+          "QUEUE:min",
+          "EARLY:max"
+        ],
+        "example": [
+          3,
+          6,
+          12,
+          8,
+          4,
+          8
+        ]
+      },
+      "maximum": {
+        "count": 22,
+        "proof": [
+          "EARLY:min",
+          "QUEUE:max",
+          "ROLL2:max"
+        ],
+        "example": [
+          5,
+          4,
+          12,
+          10,
+          2,
+          8
+        ]
+      },
+      "next": {
+        "row": "ROLL2",
+        "slot": 1,
+        "subtractFrom": 26,
+        "possible": [
+          4,
+          6
+        ],
+        "withinIfAtLeast": 6
+      }
+    }
+  },
+  "limit": {
+    "outputs": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_db6b51c238e44eed97682c07",
+        "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+        "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-d49ac3499e3be6fe32fc27fb008d66b91eb65c186ac6f1374e68f519edc3016e",
+        "pack": {
+          "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+          "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2"
+        }
+      }
+    },
+    "ranges": [
+      [
+        0,
+        1600
+      ],
+      [
+        1600,
+        1639
+      ]
+    ],
+    "answer": {
+      "status": "WITHIN",
+      "minimum": {
+        "count": 20,
+        "proof": [
+          "ROLL2:min",
+          "READ:max"
+        ],
+        "example": [
+          3,
+          6,
+          12,
+          8,
+          4,
+          8
+        ]
+      },
+      "maximum": {
+        "count": 20,
+        "proof": [
+          "READ:min",
+          "ROLL2:max"
+        ],
+        "example": [
+          3,
+          6,
+          12,
+          8,
+          4,
+          8
+        ]
+      },
+      "next": null
+    }
+  },
+  "over": {
+    "outputs": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_debab5a876bf476ab33728aa",
+        "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+        "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-24bc98e801a239fab5e7139686b84029140ad4413a3c4d09d5939e9058efdeda",
+        "pack": {
+          "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+          "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2"
+        }
+      }
+    },
+    "ranges": [
+      [
+        0,
+        1600
+      ],
+      [
+        1600,
+        1649
+      ]
+    ],
+    "answer": {
+      "status": "OVER",
+      "minimum": {
+        "count": 21,
+        "proof": [
+          "ROLL2:min",
+          "READ:max"
+        ],
+        "example": [
+          4,
+          5,
+          12,
+          9,
+          3,
+          8
+        ]
+      },
+      "maximum": {
+        "count": 21,
+        "proof": [
+          "READ:min",
+          "ROLL2:max"
+        ],
+        "example": [
+          4,
+          5,
+          12,
+          9,
+          3,
+          8
+        ]
+      },
+      "next": null
+    }
+  },
+  "conflict": {
+    "outputs": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_13052f0215694081ae0a3306",
+        "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+        "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-9906cfaf97762d4c4c1e2d586539f6aa3827c32515dbba6f55f8bfdd820be5c8",
+        "pack": {
+          "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+          "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2"
+        }
+      }
+    },
+    "ranges": [
+      [
+        0,
+        1600
+      ],
+      [
+        1600,
+        1696
+      ]
+    ],
+    "answer": {
+      "status": "CONFLICT",
+      "cycle": [
+        "QUEUE:min",
+        "EARLY:max",
+        "READ:min"
+      ]
+    }
+  },
+  "gap": {
+    "outputs": {
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_6284eccbb2b3422896eec1f6",
+        "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+        "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-67ad927bcd46f1723cad2f49278074dacedffc1b23e9236d6cb51a78d8bc657a",
+        "pack": {
+          "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+          "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2"
+        }
+      }
+    },
+    "ranges": [
+      [
+        0,
+        1460
+      ]
+    ],
+    "answer": {
+      "status": "UNRESOLVED",
+      "minimum": {
+        "count": 12,
+        "proof": [
+          "slot:3",
+          "ROLL1:min",
+          "EARLY:max"
+        ],
+        "example": [
+          5,
+          4,
+          12,
+          0,
+          0,
+          0
+        ]
+      },
+      "maximum": {
+        "count": null,
+        "freeSlot": 3
+      },
+      "next": null
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+    "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_debab5a876bf476ab33728aa",
+    "createdAt": "2026-12-27T10:08:02.699Z",
+    "imageId": "meter",
+    "byteSha256": "85c72db68b8df47b8cdab9abd912e1001f879a230e4ee36f44d34b1c57b1d804",
+    "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2",
+    "query": "\"confirmed quota excess\"",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 3,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 2,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "confirmed quota excess",
+              "phrase": true
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-3fc54ac226982aa510e71afcbea78bfd1c5f0cae7dc4ee7ae982c4981a5e75cc",
+      "hits": [
+        {
+          "objectId": "sha256-cd2cf459c2bc8463f1a82ec874af9f6deee8326a847de70b586e8d532c7aa88d",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-c7bd5747eb643fb693cf6f336b86010db48b52a348bbb96a647fbb5c6097e937"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-9efe26268a8e29725cdea5818081ddfd817791b21c769c1853ac2c9e33d88bc2",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-3fc54ac226982aa510e71afcbea78bfd1c5f0cae7dc4ee7ae982c4981a5e75cc",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-cd2cf459c2bc8463f1a82ec874af9f6deee8326a847de70b586e8d532c7aa88d",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-04a760a335866863b2671af9853479ca3ccebbbf5bcae75f4bbd763a2a654814"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-cd2cf459c2bc8463f1a82ec874af9f6deee8326a847de70b586e8d532c7aa88d",
+        "start": 0,
+        "end": 1600
+      }
+    ]
+  }
+}

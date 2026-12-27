@@ -1,0 +1,33 @@
+{
+  "name": "knolo-meter-window",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Reconcile overlapping counter reports with local Knolo evidence and checkable bounds.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "demo": "node bin/meter.mjs demo",
+    "verify": "node bin/meter.mjs verify",
+    "replay": "node bin/meter.mjs replay",
+    "test": "node --test",
+    "check": "npm test && npm run verify && npm run replay && node bin/render.mjs --check"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4"
+  },
+  "overrides": {
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/tools": "0.2.2",
+    "@knolo/exchange": "0.1.1"
+  },
+  "devDependencies": {
+    "esbuild-wasm": "0.28.2"
+  }
+}

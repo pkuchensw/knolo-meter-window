@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Meter Window · Offline counter review</title>
+<style>/* STYLES */</style>
+</head>
+<body>
+<header><div class="nav wrap">
+  <div class="word"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="10" fill="#123d41"/><path d="M9 30V19m8 11V10m8 20V15m8 15v-8" stroke="#9fe4c7" stroke-width="4" stroke-linecap="round"/></svg>Meter Window</div>
+  <div class="tools">
+    <span class="local" id="local"></span>
+    <button id="lang" class="text">中文</button>
+    <button id="edit"></button>
+    <button id="save" class="solid"></button>
+  </div>
+</div></header>
+<div id="loading" role="status" class="wrap">Checking five Knolo records locally…</div>
+<main class="wrap" id="desk" hidden>
+  <section class="heading">
+    <div><div class="eyebrow" id="eyebrow"></div><h1 id="question"></h1>
+    <p id="subtitle"></p></div>
+    <div id="result" role="status" aria-live="polite"></div>
+  </section>
+  <div class="workspace">
+    <div class="left">
+      <section class="panel chart">
+        <div class="panelTitle"><h2 id="chartTitle"></h2><div class="legend" id="legend"></div></div>
+        <div id="diagram" tabindex="0"></div>
+        <div id="explain"></div>
+      </section>
+      <section class="panel readings">
+        <div class="panelTitle"><h2 id="readingTitle"></h2><span id="stat"></span></div>
+        <div id="table"></div>
+      </section>
+    </div>
+    <aside>
+      <section class="panel read">
+        <div class="eyebrow" id="step"></div>
+        <h2 id="prompt"></h2>
+        <p id="advice"></p>
+        <div id="buttons"></div>
+        <div id="outcome"></div>
+        <div class="alt"><button class="text" id="gap"></button><button class="text" id="reset"></button></div>
+      </section>
+      <section class="panel evidence">
+        <div class="panelTitle"><h2 id="evidenceTitle"></h2><span id="check"></span></div>
+        <div id="receipt"></div>
+        <details id="receiptDetails"><summary id="receiptSummary"></summary><div id="receiptBody"></div></details>
+      </section>
+      <details class="panel details" id="math"><summary id="mathSummary"></summary><div id="chains"></div></details>
+    </aside>
+  </div>
+  <footer><div id="footer"></div><button id="about" class="text">Apache-2.0</button></footer>
+</main>
+<dialog id="editor"><div class="dialogHead"><h2 id="editHead"></h2><button id="cancel" aria-label="Close">×</button></div>
+<p id="editHelp"></p>
+<textarea spellcheck="false" autocomplete="off" id="payload" aria-label="Report JSON"></textarea>
+<p class="error" id="err" role="alert"></p>
+<div class="dialogFeet"><button id="sample"></button><button id="apply" class="solid"></button></div>
+</dialog>
+<dialog id="license"><div class="dialogHead"><h2>Meter Window · Apache-2.0</h2><button id="closeLicense" aria-label="Close">×</button></div>
+<p>This standalone file includes selected modules from @knolo/core 6.2.4 under Apache-2.0, bundled and minified for offline use. Its verification logic is unchanged. The scenario, checker, interface and host code were produced with OpenAI Codex. The data is fictional.</p>
+<pre>@@LICENSE@@</pre></dialog>
+<script id="release" type="application/json">@@DATA@@</script>
+<script>/* BUNDLE */</script>
+</body>
+</html>
